@@ -1,7 +1,7 @@
 
 def show_intro():
     print("==============================")
-    print("     MYSTERY ESCAPE GAME")
+    print("     MYSTERY ESCAPE GAME!!")
     print("==============================")
     print()
     print("You wake up in a locked room.")
