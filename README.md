@@ -1,9 +1,4 @@
 # Mystery Escape Game
-
-## Project Title
-Mystery Escape Game
-
-## Description
 Mystery Escape Game is a simple text-based Python game. The player wakes up in a locked room and must explore the room, find a hidden key, and use it to unlock the door and escape.
 
 The game is designed for beginners to practice Python programming concepts such as functions, loops, conditional statements, and user input.
@@ -26,7 +21,7 @@ The game is designed for beginners to practice Python programming concepts such 
 5. Run the following command:
 
 ```bash
-python main.py
+python starter.py
 ```
 
 6. Follow the instructions displayed in the terminal.
@@ -43,11 +38,7 @@ python starter.py
 
 ## Screenshots
 
-Example:
-- Game introduction
-- Room exploration
-- Finding the key
-- Escaping the room
+![screenshot](media/screenshot.png)
 
 ## Technologies Used
 - Python
